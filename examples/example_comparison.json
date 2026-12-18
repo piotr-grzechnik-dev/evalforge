@@ -1,0 +1,1210 @@
+{
+  "kind": "comparison",
+  "schema_version": 1,
+  "suite": "Invoice extraction / quality study",
+  "dataset_sha256": "c99d23ac858cd270409682448455eeca709ece1cb15832269f5fec2f5b91f76c",
+  "a": {
+    "suite": "Invoice extraction / quality study",
+    "provider": "mock",
+    "model": "fixture-a",
+    "total": 10,
+    "passed": 10,
+    "contract_valid": 10,
+    "results": [
+      {
+        "id": "invoice-01",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Example Studio",
+          "invoice_number": "DEMO-001",
+          "currency": "PLN",
+          "net": 99.25,
+          "tax": 22.83,
+          "total": 122.08,
+          "due_date": "2026-02-11"
+        },
+        "expected": {
+          "seller": "Example Studio",
+          "invoice_number": "DEMO-001",
+          "currency": "PLN",
+          "net": 99.25,
+          "tax": 22.83,
+          "total": 122.08,
+          "due_date": "2026-02-11"
+        },
+        "matcher": {
+          "type": "exact",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-02",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Sample Bakery",
+          "invoice_number": "DEMO-002",
+          "currency": "PLN",
+          "net": 118.5,
+          "tax": 27.26,
+          "total": 145.76,
+          "due_date": "2026-02-12"
+        },
+        "expected": {
+          "seller": "Sample Bakery",
+          "invoice_number": "DEMO-002",
+          "currency": "PLN",
+          "net": 118.5,
+          "tax": 27.26,
+          "total": 145.76,
+          "due_date": "2026-02-12"
+        },
+        "matcher": {
+          "type": "exact",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-03",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Fictional Design",
+          "invoice_number": "DEMO-003",
+          "currency": "EUR",
+          "net": 137.75,
+          "tax": 31.68,
+          "total": 169.43,
+          "due_date": "2026-02-13"
+        },
+        "expected": {
+          "seller": "Fictional Design",
+          "total": 169.43,
+          "due_date": "2026-02-13"
+        },
+        "matcher": {
+          "type": "fields-subset",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-04",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Demo Services",
+          "invoice_number": "DEMO-004",
+          "currency": "PLN",
+          "net": 157.0,
+          "tax": 36.11,
+          "total": 193.11,
+          "due_date": "2026-02-14"
+        },
+        "expected": {
+          "seller": "Demo Services",
+          "invoice_number": "DEMO-004",
+          "currency": "PLN",
+          "net": 157.0,
+          "tax": 36.11,
+          "total": 193.11,
+          "due_date": "2026-02-14"
+        },
+        "matcher": {
+          "type": "exact",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-05",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Illustrative Books",
+          "invoice_number": "DEMO-005",
+          "currency": "PLN",
+          "net": 176.25,
+          "tax": 40.54,
+          "total": 216.79,
+          "due_date": "2026-02-15"
+        },
+        "expected": {
+          "seller": "Illustrative Books",
+          "invoice_number": "DEMO-005",
+          "currency": "PLN",
+          "net": 176.25,
+          "tax": 40.54,
+          "total": 216.79,
+          "due_date": "2026-02-15"
+        },
+        "matcher": {
+          "type": "exact",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-06",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Sample Repairs",
+          "invoice_number": "DEMO-006",
+          "currency": "EUR",
+          "net": 195.5,
+          "tax": 44.97,
+          "total": 240.47,
+          "due_date": "2026-02-16"
+        },
+        "expected": {
+          "seller": "Sample Repairs",
+          "total": 240.47,
+          "due_date": "2026-02-16"
+        },
+        "matcher": {
+          "type": "fields-subset",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-07",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Example Catering",
+          "invoice_number": "DEMO-007",
+          "currency": "PLN",
+          "net": 214.75,
+          "tax": 49.39,
+          "total": 264.14,
+          "due_date": "2026-02-17"
+        },
+        "expected": {
+          "seller": "Example Catering",
+          "invoice_number": "DEMO-007",
+          "currency": "PLN",
+          "net": 214.75,
+          "tax": 49.39,
+          "total": 264.14,
+          "due_date": "2026-02-17"
+        },
+        "matcher": {
+          "type": "exact",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-08",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Demo Workshops",
+          "invoice_number": "DEMO-008",
+          "currency": "PLN",
+          "net": 234.0,
+          "tax": 53.82,
+          "total": 287.82,
+          "due_date": "2026-02-18"
+        },
+        "expected": {
+          "seller": "Demo Workshops",
+          "invoice_number": "DEMO-008",
+          "currency": "PLN",
+          "net": 234.0,
+          "tax": 53.82,
+          "total": 287.82,
+          "due_date": "2026-02-18"
+        },
+        "matcher": {
+          "type": "exact",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-09",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Fictional Print",
+          "invoice_number": "DEMO-009",
+          "currency": "EUR",
+          "net": 253.25,
+          "tax": 58.25,
+          "total": 311.5,
+          "due_date": "2026-02-19"
+        },
+        "expected": {
+          "seller": "Fictional Print",
+          "invoice_number": "DEMO-009",
+          "currency": "EUR",
+          "net": 253.25,
+          "tax": 58.25,
+          "total": 311.5,
+          "due_date": "2026-02-19"
+        },
+        "matcher": {
+          "type": "numeric-tolerance",
+          "absolute": 0.01,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-10",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Sample Ceramics",
+          "invoice_number": "DEMO-010",
+          "currency": "PLN",
+          "net": 272.5,
+          "tax": 62.68,
+          "total": 335.18,
+          "due_date": "2026-02-20"
+        },
+        "expected": {
+          "seller": "Sample Ceramics",
+          "invoice_number": "DEMO-010",
+          "currency": "PLN",
+          "net": 272.5,
+          "tax": 62.68,
+          "total": 335.18,
+          "due_date": "2026-02-20"
+        },
+        "matcher": {
+          "type": "exact",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      }
+    ],
+    "kind": "evaluation",
+    "schema_version": 1,
+    "mode": "fixture",
+    "policy": {
+      "max_attempts": 2,
+      "retry_reasons": [
+        "json",
+        "schema",
+        "truncated"
+      ]
+    },
+    "pricing": {
+      "input_per_million": 1.0,
+      "output_per_million": 4.0,
+      "cached_input_per_million": null
+    },
+    "telemetry": {
+      "calls": 10,
+      "pipeline_latency_ms": 0.2971249632537365,
+      "call_latency_total_ms": 0.055291689932346344,
+      "call_latency_p50_ms": 0.005166977643966675,
+      "call_latency_p95_ms": 0.006968481466174124,
+      "input_tokens_known": 955,
+      "output_tokens_known": 605,
+      "unknown_usage_calls": 0,
+      "usage_sources": [
+        "fixture"
+      ],
+      "cost_usd": "0.0033750000",
+      "known_cost_subtotal_usd": "0.0033750000",
+      "unknown_cost_calls": 0
+    },
+    "calls": [
+      {
+        "case_id": "invoice-01",
+        "attempt": 1,
+        "latency_ms": 0.00762520357966423,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 91,
+          "output_tokens": 56,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0003150000"
+      },
+      {
+        "case_id": "invoice-02",
+        "attempt": 1,
+        "latency_ms": 0.0061658211052417755,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 92,
+          "output_tokens": 57,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0003200000"
+      },
+      {
+        "case_id": "invoice-03",
+        "attempt": 1,
+        "latency_ms": 0.0056247226893901825,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 93,
+          "output_tokens": 58,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0003250000"
+      },
+      {
+        "case_id": "invoice-04",
+        "attempt": 1,
+        "latency_ms": 0.005749985575675964,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 94,
+          "output_tokens": 59,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0003300000"
+      },
+      {
+        "case_id": "invoice-05",
+        "attempt": 1,
+        "latency_ms": 0.005208887159824371,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 95,
+          "output_tokens": 60,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0003350000"
+      },
+      {
+        "case_id": "invoice-06",
+        "attempt": 1,
+        "latency_ms": 0.005125068128108978,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 96,
+          "output_tokens": 61,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0003400000"
+      },
+      {
+        "case_id": "invoice-07",
+        "attempt": 1,
+        "latency_ms": 0.004916917532682419,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 97,
+          "output_tokens": 62,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0003450000"
+      },
+      {
+        "case_id": "invoice-08",
+        "attempt": 1,
+        "latency_ms": 0.004875008016824722,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 98,
+          "output_tokens": 63,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0003500000"
+      },
+      {
+        "case_id": "invoice-09",
+        "attempt": 1,
+        "latency_ms": 0.005125068128108978,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 99,
+          "output_tokens": 64,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0003550000"
+      },
+      {
+        "case_id": "invoice-10",
+        "attempt": 1,
+        "latency_ms": 0.004875008016824722,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 100,
+          "output_tokens": 65,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0003600000"
+      }
+    ]
+  },
+  "b": {
+    "suite": "Invoice extraction / quality study",
+    "provider": "mock",
+    "model": "fixture-b",
+    "total": 10,
+    "passed": 8,
+    "contract_valid": 9,
+    "results": [
+      {
+        "id": "invoice-01",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Example Studio",
+          "invoice_number": "DEMO-001",
+          "currency": "PLN",
+          "net": 99.25,
+          "tax": 22.83,
+          "total": 122.08,
+          "due_date": "2026-02-11"
+        },
+        "expected": {
+          "seller": "Example Studio",
+          "invoice_number": "DEMO-001",
+          "currency": "PLN",
+          "net": 99.25,
+          "tax": 22.83,
+          "total": 122.08,
+          "due_date": "2026-02-11"
+        },
+        "matcher": {
+          "type": "exact",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-02",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Sample Bakery",
+          "invoice_number": "DEMO-002",
+          "currency": "PLN",
+          "net": 118.5,
+          "tax": 27.26,
+          "total": 145.76,
+          "due_date": "2026-02-12"
+        },
+        "expected": {
+          "seller": "Sample Bakery",
+          "invoice_number": "DEMO-002",
+          "currency": "PLN",
+          "net": 118.5,
+          "tax": 27.26,
+          "total": 145.76,
+          "due_date": "2026-02-12"
+        },
+        "matcher": {
+          "type": "exact",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-03",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Fictional Design",
+          "invoice_number": "DEMO-003",
+          "currency": "EUR",
+          "net": 137.75,
+          "tax": 31.68,
+          "total": 169.43,
+          "due_date": "2026-02-13"
+        },
+        "expected": {
+          "seller": "Fictional Design",
+          "total": 169.43,
+          "due_date": "2026-02-13"
+        },
+        "matcher": {
+          "type": "fields-subset",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-04",
+        "passed": false,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Incorrect extraction",
+          "invoice_number": "DEMO-004",
+          "currency": "PLN",
+          "net": 157.0,
+          "tax": 36.11,
+          "total": 193.11,
+          "due_date": "2026-02-14"
+        },
+        "expected": {
+          "seller": "Demo Services",
+          "invoice_number": "DEMO-004",
+          "currency": "PLN",
+          "net": 157.0,
+          "tax": 36.11,
+          "total": 193.11,
+          "due_date": "2026-02-14"
+        },
+        "matcher": {
+          "type": "exact",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [
+          "$.seller: 'Incorrect extraction' != 'Demo Services'"
+        ],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-05",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Illustrative Books",
+          "invoice_number": "DEMO-005",
+          "currency": "PLN",
+          "net": 176.25,
+          "tax": 40.54,
+          "total": 216.79,
+          "due_date": "2026-02-15"
+        },
+        "expected": {
+          "seller": "Illustrative Books",
+          "invoice_number": "DEMO-005",
+          "currency": "PLN",
+          "net": 176.25,
+          "tax": 40.54,
+          "total": 216.79,
+          "due_date": "2026-02-15"
+        },
+        "matcher": {
+          "type": "exact",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-06",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Sample Repairs",
+          "invoice_number": "DEMO-006",
+          "currency": "EUR",
+          "net": 195.5,
+          "tax": 44.97,
+          "total": 240.47,
+          "due_date": "2026-02-16"
+        },
+        "expected": {
+          "seller": "Sample Repairs",
+          "total": 240.47,
+          "due_date": "2026-02-16"
+        },
+        "matcher": {
+          "type": "fields-subset",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-07",
+        "passed": false,
+        "contract_valid": false,
+        "actual": null,
+        "expected": {
+          "seller": "Example Catering",
+          "invoice_number": "DEMO-007",
+          "currency": "PLN",
+          "net": 214.75,
+          "tax": 49.39,
+          "total": 264.14,
+          "due_date": "2026-02-17"
+        },
+        "matcher": {
+          "type": "exact",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [
+          "Contract rejected: truncated"
+        ],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": false,
+            "reason": "truncated",
+            "errors": [
+              "finish_reason=length"
+            ]
+          },
+          {
+            "number": 2,
+            "accepted": false,
+            "reason": "truncated",
+            "errors": [
+              "finish_reason=length"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "invoice-08",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Demo Workshops",
+          "invoice_number": "DEMO-008",
+          "currency": "PLN",
+          "net": 234.0,
+          "tax": 53.82,
+          "total": 287.82,
+          "due_date": "2026-02-18"
+        },
+        "expected": {
+          "seller": "Demo Workshops",
+          "invoice_number": "DEMO-008",
+          "currency": "PLN",
+          "net": 234.0,
+          "tax": 53.82,
+          "total": 287.82,
+          "due_date": "2026-02-18"
+        },
+        "matcher": {
+          "type": "exact",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-09",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Fictional Print",
+          "invoice_number": "DEMO-009",
+          "currency": "EUR",
+          "net": 253.25,
+          "tax": 58.25,
+          "total": 311.5,
+          "due_date": "2026-02-19"
+        },
+        "expected": {
+          "seller": "Fictional Print",
+          "invoice_number": "DEMO-009",
+          "currency": "EUR",
+          "net": 253.25,
+          "tax": 58.25,
+          "total": 311.5,
+          "due_date": "2026-02-19"
+        },
+        "matcher": {
+          "type": "numeric-tolerance",
+          "absolute": 0.01,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": false,
+            "reason": "json",
+            "errors": [
+              "Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+            ]
+          },
+          {
+            "number": 2,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "invoice-10",
+        "passed": true,
+        "contract_valid": true,
+        "actual": {
+          "seller": "Sample Ceramics",
+          "invoice_number": "DEMO-010",
+          "currency": "PLN",
+          "net": 272.5,
+          "tax": 62.68,
+          "total": 335.18,
+          "due_date": "2026-02-20"
+        },
+        "expected": {
+          "seller": "Sample Ceramics",
+          "invoice_number": "DEMO-010",
+          "currency": "PLN",
+          "net": 272.5,
+          "tax": 62.68,
+          "total": 335.18,
+          "due_date": "2026-02-20"
+        },
+        "matcher": {
+          "type": "exact",
+          "absolute": 0.0,
+          "relative": 0.0
+        },
+        "differences": [],
+        "attempts": [
+          {
+            "number": 1,
+            "accepted": true,
+            "reason": "accepted",
+            "errors": []
+          }
+        ]
+      }
+    ],
+    "kind": "evaluation",
+    "schema_version": 1,
+    "mode": "fixture",
+    "policy": {
+      "max_attempts": 2,
+      "retry_reasons": [
+        "json",
+        "schema",
+        "truncated"
+      ]
+    },
+    "pricing": {
+      "input_per_million": 0.5,
+      "output_per_million": 2.0,
+      "cached_input_per_million": null
+    },
+    "telemetry": {
+      "calls": 12,
+      "pipeline_latency_ms": 0.31137512996792793,
+      "call_latency_total_ms": 0.06262585520744324,
+      "call_latency_p50_ms": 0.00510411337018013,
+      "call_latency_p95_ms": 0.005849776789546013,
+      "input_tokens_known": 1151,
+      "output_tokens_known": 731,
+      "unknown_usage_calls": 0,
+      "usage_sources": [
+        "fixture"
+      ],
+      "cost_usd": "0.0020375000",
+      "known_cost_subtotal_usd": "0.0020375000",
+      "unknown_cost_calls": 0
+    },
+    "calls": [
+      {
+        "case_id": "invoice-01",
+        "attempt": 1,
+        "latency_ms": 0.0061248429119586945,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 91,
+          "output_tokens": 56,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0001575000"
+      },
+      {
+        "case_id": "invoice-02",
+        "attempt": 1,
+        "latency_ms": 0.0053336843848228455,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 92,
+          "output_tokens": 57,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0001600000"
+      },
+      {
+        "case_id": "invoice-03",
+        "attempt": 1,
+        "latency_ms": 0.005042180418968201,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 93,
+          "output_tokens": 58,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0001625000"
+      },
+      {
+        "case_id": "invoice-04",
+        "attempt": 1,
+        "latency_ms": 0.005166977643966675,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 94,
+          "output_tokens": 59,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0001650000"
+      },
+      {
+        "case_id": "invoice-05",
+        "attempt": 1,
+        "latency_ms": 0.005042180418968201,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 95,
+          "output_tokens": 60,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0001675000"
+      },
+      {
+        "case_id": "invoice-06",
+        "attempt": 1,
+        "latency_ms": 0.004875008016824722,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 96,
+          "output_tokens": 61,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0001700000"
+      },
+      {
+        "case_id": "invoice-07",
+        "attempt": 1,
+        "latency_ms": 0.004915986210107803,
+        "outcome": "length",
+        "usage": {
+          "input_tokens": 97,
+          "output_tokens": 62,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0001725000"
+      },
+      {
+        "case_id": "invoice-07",
+        "attempt": 2,
+        "latency_ms": 0.005333218723535538,
+        "outcome": "length",
+        "usage": {
+          "input_tokens": 97,
+          "output_tokens": 62,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0001725000"
+      },
+      {
+        "case_id": "invoice-08",
+        "attempt": 1,
+        "latency_ms": 0.0056247226893901825,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 98,
+          "output_tokens": 63,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0001750000"
+      },
+      {
+        "case_id": "invoice-09",
+        "attempt": 1,
+        "latency_ms": 0.004958827048540115,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 99,
+          "output_tokens": 64,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0001775000"
+      },
+      {
+        "case_id": "invoice-09",
+        "attempt": 2,
+        "latency_ms": 0.005166046321392059,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 99,
+          "output_tokens": 64,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0001775000"
+      },
+      {
+        "case_id": "invoice-10",
+        "attempt": 1,
+        "latency_ms": 0.005042180418968201,
+        "outcome": "stop",
+        "usage": {
+          "input_tokens": 100,
+          "output_tokens": 65,
+          "cached_input_tokens": 0,
+          "source": "fixture"
+        },
+        "cost_usd": "0.0001800000"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "id": "invoice-01",
+      "a_passed": true,
+      "b_passed": true,
+      "change": "same",
+      "a_differences": [],
+      "b_differences": []
+    },
+    {
+      "id": "invoice-02",
+      "a_passed": true,
+      "b_passed": true,
+      "change": "same",
+      "a_differences": [],
+      "b_differences": []
+    },
+    {
+      "id": "invoice-03",
+      "a_passed": true,
+      "b_passed": true,
+      "change": "same",
+      "a_differences": [],
+      "b_differences": []
+    },
+    {
+      "id": "invoice-04",
+      "a_passed": true,
+      "b_passed": false,
+      "change": "regressed",
+      "a_differences": [],
+      "b_differences": [
+        "$.seller: 'Incorrect extraction' != 'Demo Services'"
+      ]
+    },
+    {
+      "id": "invoice-05",
+      "a_passed": true,
+      "b_passed": true,
+      "change": "same",
+      "a_differences": [],
+      "b_differences": []
+    },
+    {
+      "id": "invoice-06",
+      "a_passed": true,
+      "b_passed": true,
+      "change": "same",
+      "a_differences": [],
+      "b_differences": []
+    },
+    {
+      "id": "invoice-07",
+      "a_passed": true,
+      "b_passed": false,
+      "change": "regressed",
+      "a_differences": [],
+      "b_differences": [
+        "Contract rejected: truncated"
+      ]
+    },
+    {
+      "id": "invoice-08",
+      "a_passed": true,
+      "b_passed": true,
+      "change": "same",
+      "a_differences": [],
+      "b_differences": []
+    },
+    {
+      "id": "invoice-09",
+      "a_passed": true,
+      "b_passed": true,
+      "change": "same",
+      "a_differences": [],
+      "b_differences": []
+    },
+    {
+      "id": "invoice-10",
+      "a_passed": true,
+      "b_passed": true,
+      "change": "same",
+      "a_differences": [],
+      "b_differences": []
+    }
+  ],
+  "deltas_b_minus_a": {
+    "passed": -2,
+    "pass_rate_percentage_points": -20.0,
+    "cost_usd": "-0.0013375000",
+    "pipeline_latency_ms": 0.014250166714191437
+  }
+}

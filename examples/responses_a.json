@@ -1,0 +1,112 @@
+{
+  "invoice-01": [
+    {
+      "text": "{\"seller\": \"Example Studio\", \"invoice_number\": \"DEMO-001\", \"currency\": \"PLN\", \"net\": 99.25, \"tax\": 22.83, \"total\": 122.08, \"due_date\": \"2026-02-11\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "input_tokens": 91,
+        "output_tokens": 56,
+        "source": "fixture"
+      }
+    }
+  ],
+  "invoice-02": [
+    {
+      "text": "{\"seller\": \"Sample Bakery\", \"invoice_number\": \"DEMO-002\", \"currency\": \"PLN\", \"net\": 118.5, \"tax\": 27.26, \"total\": 145.76, \"due_date\": \"2026-02-12\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "input_tokens": 92,
+        "output_tokens": 57,
+        "source": "fixture"
+      }
+    }
+  ],
+  "invoice-03": [
+    {
+      "text": "{\"seller\": \"Fictional Design\", \"invoice_number\": \"DEMO-003\", \"currency\": \"EUR\", \"net\": 137.75, \"tax\": 31.68, \"total\": 169.43, \"due_date\": \"2026-02-13\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "input_tokens": 93,
+        "output_tokens": 58,
+        "source": "fixture"
+      }
+    }
+  ],
+  "invoice-04": [
+    {
+      "text": "{\"seller\": \"Demo Services\", \"invoice_number\": \"DEMO-004\", \"currency\": \"PLN\", \"net\": 157.0, \"tax\": 36.11, \"total\": 193.11, \"due_date\": \"2026-02-14\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "input_tokens": 94,
+        "output_tokens": 59,
+        "source": "fixture"
+      }
+    }
+  ],
+  "invoice-05": [
+    {
+      "text": "{\"seller\": \"Illustrative Books\", \"invoice_number\": \"DEMO-005\", \"currency\": \"PLN\", \"net\": 176.25, \"tax\": 40.54, \"total\": 216.79, \"due_date\": \"2026-02-15\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "input_tokens": 95,
+        "output_tokens": 60,
+        "source": "fixture"
+      }
+    }
+  ],
+  "invoice-06": [
+    {
+      "text": "{\"seller\": \"Sample Repairs\", \"invoice_number\": \"DEMO-006\", \"currency\": \"EUR\", \"net\": 195.5, \"tax\": 44.97, \"total\": 240.47, \"due_date\": \"2026-02-16\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "input_tokens": 96,
+        "output_tokens": 61,
+        "source": "fixture"
+      }
+    }
+  ],
+  "invoice-07": [
+    {
+      "text": "{\"seller\": \"Example Catering\", \"invoice_number\": \"DEMO-007\", \"currency\": \"PLN\", \"net\": 214.75, \"tax\": 49.39, \"total\": 264.14, \"due_date\": \"2026-02-17\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "input_tokens": 97,
+        "output_tokens": 62,
+        "source": "fixture"
+      }
+    }
+  ],
+  "invoice-08": [
+    {
+      "text": "{\"seller\": \"Demo Workshops\", \"invoice_number\": \"DEMO-008\", \"currency\": \"PLN\", \"net\": 234.0, \"tax\": 53.82, \"total\": 287.82, \"due_date\": \"2026-02-18\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "input_tokens": 98,
+        "output_tokens": 63,
+        "source": "fixture"
+      }
+    }
+  ],
+  "invoice-09": [
+    {
+      "text": "{\"seller\": \"Fictional Print\", \"invoice_number\": \"DEMO-009\", \"currency\": \"EUR\", \"net\": 253.25, \"tax\": 58.25, \"total\": 311.5, \"due_date\": \"2026-02-19\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "input_tokens": 99,
+        "output_tokens": 64,
+        "source": "fixture"
+      }
+    }
+  ],
+  "invoice-10": [
+    {
+      "text": "{\"seller\": \"Sample Ceramics\", \"invoice_number\": \"DEMO-010\", \"currency\": \"PLN\", \"net\": 272.5, \"tax\": 62.68, \"total\": 335.18, \"due_date\": \"2026-02-20\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "input_tokens": 100,
+        "output_tokens": 65,
+        "source": "fixture"
+      }
+    }
+  ]
+}

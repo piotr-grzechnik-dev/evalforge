@@ -1,0 +1,160 @@
+{
+  "name": "Invoice extraction / quality study",
+  "fixtures": "responses_a.json",
+  "vectors": [
+    {
+      "id": "invoice-01",
+      "input": "Extract this fictional invoice into the invoice JSON schema.\nSeller: Example Studio\nDocument: DEMO-001\nNet: 99.25 PLN\nTax: 22.83\nTotal: 122.08\nPayment due: 2026-02-11",
+      "expected": {
+        "seller": "Example Studio",
+        "invoice_number": "DEMO-001",
+        "currency": "PLN",
+        "net": 99.25,
+        "tax": 22.83,
+        "total": 122.08,
+        "due_date": "2026-02-11"
+      },
+      "matcher": {
+        "type": "exact"
+      }
+    },
+    {
+      "id": "invoice-02",
+      "input": "Extract this fictional invoice into the invoice JSON schema.\nSeller: Sample Bakery\nDocument: DEMO-002\nNet: 118.50 PLN\nTax: 27.26\nTotal: 145.76\nPayment due: 2026-02-12",
+      "expected": {
+        "seller": "Sample Bakery",
+        "invoice_number": "DEMO-002",
+        "currency": "PLN",
+        "net": 118.5,
+        "tax": 27.26,
+        "total": 145.76,
+        "due_date": "2026-02-12"
+      },
+      "matcher": {
+        "type": "exact"
+      }
+    },
+    {
+      "id": "invoice-03",
+      "input": "Extract this fictional invoice into the invoice JSON schema.\nSeller: Fictional Design\nDocument: DEMO-003\nNet: 137.75 EUR\nTax: 31.68\nTotal: 169.43\nPayment due: 2026-02-13",
+      "expected": {
+        "seller": "Fictional Design",
+        "total": 169.43,
+        "due_date": "2026-02-13"
+      },
+      "matcher": {
+        "type": "fields-subset"
+      }
+    },
+    {
+      "id": "invoice-04",
+      "input": "Extract this fictional invoice into the invoice JSON schema.\nSeller: Demo Services\nDocument: DEMO-004\nNet: 157.00 PLN\nTax: 36.11\nTotal: 193.11\nPayment due: 2026-02-14",
+      "expected": {
+        "seller": "Demo Services",
+        "invoice_number": "DEMO-004",
+        "currency": "PLN",
+        "net": 157.0,
+        "tax": 36.11,
+        "total": 193.11,
+        "due_date": "2026-02-14"
+      },
+      "matcher": {
+        "type": "exact"
+      }
+    },
+    {
+      "id": "invoice-05",
+      "input": "Extract this fictional invoice into the invoice JSON schema.\nSeller: Illustrative Books\nDocument: DEMO-005\nNet: 176.25 PLN\nTax: 40.54\nTotal: 216.79\nPayment due: 2026-02-15",
+      "expected": {
+        "seller": "Illustrative Books",
+        "invoice_number": "DEMO-005",
+        "currency": "PLN",
+        "net": 176.25,
+        "tax": 40.54,
+        "total": 216.79,
+        "due_date": "2026-02-15"
+      },
+      "matcher": {
+        "type": "exact"
+      }
+    },
+    {
+      "id": "invoice-06",
+      "input": "Extract this fictional invoice into the invoice JSON schema.\nSeller: Sample Repairs\nDocument: DEMO-006\nNet: 195.50 EUR\nTax: 44.97\nTotal: 240.47\nPayment due: 2026-02-16",
+      "expected": {
+        "seller": "Sample Repairs",
+        "total": 240.47,
+        "due_date": "2026-02-16"
+      },
+      "matcher": {
+        "type": "fields-subset"
+      }
+    },
+    {
+      "id": "invoice-07",
+      "input": "Extract this fictional invoice into the invoice JSON schema.\nSeller: Example Catering\nDocument: DEMO-007\nNet: 214.75 PLN\nTax: 49.39\nTotal: 264.14\nPayment due: 2026-02-17",
+      "expected": {
+        "seller": "Example Catering",
+        "invoice_number": "DEMO-007",
+        "currency": "PLN",
+        "net": 214.75,
+        "tax": 49.39,
+        "total": 264.14,
+        "due_date": "2026-02-17"
+      },
+      "matcher": {
+        "type": "exact"
+      }
+    },
+    {
+      "id": "invoice-08",
+      "input": "Extract this fictional invoice into the invoice JSON schema.\nSeller: Demo Workshops\nDocument: DEMO-008\nNet: 234.00 PLN\nTax: 53.82\nTotal: 287.82\nPayment due: 2026-02-18",
+      "expected": {
+        "seller": "Demo Workshops",
+        "invoice_number": "DEMO-008",
+        "currency": "PLN",
+        "net": 234.0,
+        "tax": 53.82,
+        "total": 287.82,
+        "due_date": "2026-02-18"
+      },
+      "matcher": {
+        "type": "exact"
+      }
+    },
+    {
+      "id": "invoice-09",
+      "input": "Extract this fictional invoice into the invoice JSON schema.\nSeller: Fictional Print\nDocument: DEMO-009\nNet: 253.25 EUR\nTax: 58.25\nTotal: 311.50\nPayment due: 2026-02-19",
+      "expected": {
+        "seller": "Fictional Print",
+        "invoice_number": "DEMO-009",
+        "currency": "EUR",
+        "net": 253.25,
+        "tax": 58.25,
+        "total": 311.5,
+        "due_date": "2026-02-19"
+      },
+      "matcher": {
+        "type": "numeric-tolerance",
+        "absolute": 0.01,
+        "relative": 0.0
+      }
+    },
+    {
+      "id": "invoice-10",
+      "input": "Extract this fictional invoice into the invoice JSON schema.\nSeller: Sample Ceramics\nDocument: DEMO-010\nNet: 272.50 PLN\nTax: 62.68\nTotal: 335.18\nPayment due: 2026-02-20",
+      "expected": {
+        "seller": "Sample Ceramics",
+        "invoice_number": "DEMO-010",
+        "currency": "PLN",
+        "net": 272.5,
+        "tax": 62.68,
+        "total": 335.18,
+        "due_date": "2026-02-20"
+      },
+      "matcher": {
+        "type": "exact"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "provider": "mock",
+  "model": "fixture-a",
+  "vectors": "vectors.yaml",
+  "fixtures": "responses_a.json",
+  "retry": {
+    "max_attempts": 2
+  },
+  "pricing": {
+    "input_per_million": 1.0,
+    "output_per_million": 4.0
+  }
+}
