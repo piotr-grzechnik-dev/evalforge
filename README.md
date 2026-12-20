@@ -80,6 +80,9 @@ report plus `10/10` in the generated JSON. Image execution has not been verified
 in the local offline development environment; the first hosted CI run after
 publication supplies that evidence. No image is published to a registry.
 
+See the [Polish Docker walkthrough](docs/DOCKER_LEKCJA.md) and the
+[independent January exercise](docs/ZADANIE_STYCZEN.md).
+
 ## Quickstart
 
 ```bash
