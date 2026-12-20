@@ -31,3 +31,33 @@ jobs:
         run: python -m pytest -q
       - name: Lint
         run: python -m ruff check .
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Validate Compose and build runtime image
+        run: |
+          docker compose config --quiet
+          docker build --tag evalforge:local .
+      - name: Check the default image user
+        run: |
+          docker run --rm --network none --entrypoint python evalforge:local \
+            -c 'import os; assert os.getuid() == 10001 and os.getgid() == 10001'
+      - name: Run the real Compose demo
+        run: |
+          mkdir -p out
+          LOCAL_UID="$(id -u)" LOCAL_GID="$(id -g)" docker compose run --rm demo
+      - name: Verify the generated report
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          report = Path('out/report.html').read_text(encoding='utf-8')
+          result = json.loads(Path('out/results.json').read_text(encoding='utf-8'))
+          assert len(report) > 1024 and '<html' in report.lower() and '</html>' in report.lower()
+          assert result['passed'] == result['total'] == 10, 'Expected 10/10 golden vectors'
+          print('Container smoke passed: HTML report and 10/10 golden vectors')
+          PY

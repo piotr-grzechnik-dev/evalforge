@@ -38,6 +38,48 @@ ruff check .
 Runtime dependencies are Pydantic and Jinja2. Pytest and Ruff are included in
 the `dev` extra.
 
+## Run with Docker
+
+From the repository root, on a machine with Docker and BuildKit:
+
+```bash
+docker build -t evalforge:local .
+mkdir -p out && docker run --rm --network none --user "$(id -u):$(id -g)" -v "$PWD/out:/out" evalforge:local run examples/vectors.yaml --provider mock --out /out
+```
+
+Open `out/report.html`; `out/results.json` contains the same evaluation data.
+The included inputs and responses are fictional. No provider key is needed.
+Building downloads Python and dependencies; the mock evaluation needs no network.
+`--out` is a directory for `run`, not an HTML filename.
+
+The equivalent one-shot Compose demo uses the image built above:
+
+```bash
+mkdir -p out && LOCAL_UID="$(id -u)" LOCAL_GID="$(id -g)" docker compose run --rm demo
+```
+
+Create `out` first: Compose intentionally refuses to create the bind source.
+Use an ordinary non-root host account. Passing its UID/GID avoids Linux permission
+errors; without an override the image and Compose use UID/GID 10001. Compose
+disables the runtime network, makes the root filesystem read-only, provides a
+temporary `/tmp` and writes only the report outputs to the host mount. This is a
+CLI job that exits after completion, not a web server. Compose does not restart it.
+
+For your own dataset, mount a directory read-only and keep output separate:
+
+```bash
+docker run --rm --network none --user "$(id -u):$(id -g)" -v "$PWD/my-data:/input:ro" -v "$PWD/out:/out" evalforge:local run /input/vectors.yaml --provider mock --out /out
+```
+
+The existing `my-data` directory must contain the vector file and its referenced
+mock response fixtures. Other CLI commands, including `compare` and `report`,
+work through the same entrypoint. Write their results under `/out` too.
+
+The CI `docker` job builds the image, runs this Compose demo and checks a real HTML
+report plus `10/10` in the generated JSON. Image execution has not been verified
+in the local offline development environment; the first hosted CI run after
+publication supplies that evidence. No image is published to a registry.
+
 ## Quickstart
 
 ```bash

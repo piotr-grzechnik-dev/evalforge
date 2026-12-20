@@ -1,0 +1,22 @@
+services:
+  demo:
+    build:
+      context: .
+      target: runtime
+    image: evalforge:local
+    pull_policy: never
+    # Match the non-root host user when writing to a bind-mounted directory.
+    user: "${LOCAL_UID:-10001}:${LOCAL_GID:-10001}"
+    command: ["run", "examples/vectors.yaml", "--provider", "mock", "--out", "/out"]
+    network_mode: none
+    read_only: true
+    tmpfs: ["/tmp:size=64m,mode=1777"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: "no"
+    volumes:
+      - type: bind
+        source: ./out
+        target: /out
+        bind:
+          create_host_path: false

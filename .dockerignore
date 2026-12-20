@@ -1,0 +1,33 @@
+# Keep credentials, development environments and generated output out of the context.
+.git
+.github
+.venv
+venv
+**/.venv
+**/venv
+**/__pycache__
+**/*.py[cod]
+.pytest_cache
+.ruff_cache
+**/*.egg-info
+build
+dist
+out
+results
+.DS_Store
+**/.DS_Store
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+**/*.pem
+**/*.key
+**/id_rsa*
+**/id_ed25519*
+**/.aws
+**/.ssh
+*.zip
+*.tar.gz
+*.log
+# Small example images may remain in the context; COPY selects runtime input files.
